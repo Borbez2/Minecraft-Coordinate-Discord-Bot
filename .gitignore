@@ -1,0 +1,6 @@
+node_modules/
+.env
+coords.json
+wallets.json
+*.log
+.DS_Store
